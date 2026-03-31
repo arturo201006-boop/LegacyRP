@@ -1,0 +1,2 @@
+# LegacyRP
+bot Discord LegacyRP 
